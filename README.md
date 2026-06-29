@@ -1,19 +1,57 @@
-# Getting Started
-Install the dependencies and run the project
+# 🤖 AI Activity Suggester
+
+A simple learning project built with **HTML, CSS, and JavaScript** that suggests a random activity whenever the user clicks a button. The project fetches data from an external API to practice working with asynchronous JavaScript and API requests.
+
+## 🚀 Features
+
+* 🎲 Get a random activity suggestion
+* 🌐 Fetches data from a Scrimba API
+* ⚡ Built using Vanilla JavaScript
+* 📱 Simple and responsive interface
+
+## 🛠️ Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+* REST API
+
+## 📂 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/thatGuy4u/Bored-Bot.git
 ```
+
+Navigate to the project folder:
+
+```bash
+cd Bored-Bot
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Run the development server:
+
+```bash
 npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+Open the local URL shown in your terminal (usually `http://localhost:5173`).
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+## 📚 What I Learned
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+* Making API requests using `fetch()`
+* Working with Promises and asynchronous JavaScript
+* Handling JSON responses
+* Updating the DOM dynamically
+* Basic project setup using Vite
 
-Happy Coding!
+## 📄 License
+
+This project is created for learning purposes.
